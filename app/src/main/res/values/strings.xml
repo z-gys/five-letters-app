@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Five Letters</string>
+    <string name="positive_mask_label">Буквы на своих местах</string>
+    <string name="negative_mask_label">Буквы не на своих местах</string>
+    <string name="have_no_letters_label">Буквы, не встречающиеся в слове</string>
+    <string name="clear_btn_txt">Очистить все</string>
+    <string name="search_btn_txt">Найти слова</string>
+</resources>

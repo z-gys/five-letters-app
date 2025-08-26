@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="@string/positive_mask_label"
+        android:textSize="18sp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/positive_mask_1"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:maxLength="1"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+
+        <EditText
+            android:id="@+id/positive_mask_2"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:maxLength="1"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+
+        <EditText
+            android:id="@+id/positive_mask_3"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:maxLength="1"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+
+        <EditText
+            android:id="@+id/positive_mask_4"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:maxLength="1"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+
+        <EditText
+            android:id="@+id/positive_mask_5"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:maxLength="1"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+
+    </LinearLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="@string/negative_mask_label"
+        android:textSize="18sp"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/negative_mask_1"
+            android:layout_width="80dp"
+            android:layout_height="40dp"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+
+        <EditText
+            android:id="@+id/negative_mask_2"
+            android:layout_width="80dp"
+            android:layout_height="40dp"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+
+        <EditText
+            android:id="@+id/negative_mask_3"
+            android:layout_width="80dp"
+            android:layout_height="40dp"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+
+        <EditText
+            android:id="@+id/negative_mask_4"
+            android:layout_width="80dp"
+            android:layout_height="40dp"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+
+        <EditText
+            android:id="@+id/negative_mask_5"
+            android:layout_width="80dp"
+            android:layout_height="40dp"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="@string/have_no_letters_label"
+        android:textSize="18sp"/>
+    <EditText
+        android:id="@+id/have_no_letters"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:textSize="18sp"
+        tools:ignore="LabelFor" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/clear_btn"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="80dp"
+            android:text="@string/clear_btn_txt"
+            android:textSize="18sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <Button
+            android:id="@+id/search_btn"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="80dp"
+            android:text="@string/search_btn_txt"
+            android:textSize="18sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ListView
+        android:id="@+id/words_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>
